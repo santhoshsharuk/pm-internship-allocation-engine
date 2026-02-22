@@ -1,0 +1,101 @@
+internship_id,company_name,domain,required_skills,location,mode,duration_months,stipend,capacity,min_cgpa
+INT001,TechNova Solutions,Data Science,Python;SQL;Machine Learning,Chennai,Onsite,6,15000,5,7
+INT002,CodeCraft Pvt Ltd,Web Development,HTML;CSS;JavaScript;React,Bangalore,Onsite,3,12000,8,6.5
+INT003,AI Labs India,Artificial Intelligence,Python;TensorFlow;Deep Learning,Hyderabad,Hybrid,6,20000,4,7.5
+INT004,FinEdge Analytics,Data Analytics,Excel;SQL;Power BI,Mumbai,Onsite,4,10000,6,6
+INT005,CloudSphere Tech,Cloud Computing,AWS;Docker;Linux,Remote,Remote,6,18000,5,7
+INT006,SecureNet Systems,Cyber Security,Python;Network Security;Ethical Hacking,Delhi,Onsite,6,17000,3,7.2
+INT007,GreenTech Innovations,IoT,Embedded C;Arduino;Sensors,Chennai,Onsite,5,14000,4,6.8
+INT008,MarketMinds Digital,Digital Marketing,SEO;Content Writing;Social Media,Remote,Remote,3,8000,10,6
+INT009,AutoAI Motors,Computer Vision,Python;OpenCV;Deep Learning,Pune,Hybrid,6,22000,2,8
+INT010,HealthTech Systems,Software Development,Java;Spring Boot;MySQL,Bangalore,Onsite,6,16000,7,6.5
+INT011,DataBridge Corp,Data Science,Python;Pandas;Statistics,Chennai,Hybrid,6,14000,6,7
+INT012,WebGenix,Web Development,HTML;CSS;NodeJS;MongoDB,Hyderabad,Onsite,4,13000,5,6.5
+INT013,NextGen AI,Artificial Intelligence,Python;PyTorch;NLP,Delhi,Hybrid,6,21000,3,7.5
+INT014,Insight Analytics,Data Analytics,SQL;Tableau;Excel,Mumbai,Onsite,3,11000,6,6
+INT015,CloudNet Systems,Cloud Computing,Azure;Docker;Kubernetes,Bangalore,Onsite,6,19000,4,7
+INT016,SecureByte,Cyber Security,Cyber Law;Python;SIEM,Chennai,Onsite,6,15000,3,7
+INT017,IoTWorks,IoT,Raspberry Pi;Sensors;C++,Hyderabad,Onsite,5,13000,4,6.5
+INT018,BrandBoost,Digital Marketing,Google Ads;SEO;Analytics,Remote,Remote,3,9000,8,6
+INT019,VisionTech,Computer Vision,OpenCV;Python;Image Processing,Pune,Hybrid,6,20000,2,7.8
+INT020,SoftWave,Software Development,Java;Hibernate;MySQL,Delhi,Onsite,6,15000,6,6.5
+INT021,AlgoEdge,Data Science,Python;R;Machine Learning,Chennai,Onsite,6,16000,5,7
+INT022,CodeHive,Web Development,React;NodeJS;Express,Bangalore,Hybrid,4,14000,6,6.5
+INT023,DeepMind Labs,Artificial Intelligence,Python;Deep Learning;NLP,Hyderabad,Hybrid,6,22000,3,7.5
+INT024,DataVista,Data Analytics,Excel;Power BI;SQL,Mumbai,Onsite,4,10000,5,6
+INT025,CloudOps,Cloud Computing,AWS;Terraform;Linux,Remote,Remote,6,20000,4,7.2
+INT026,CyberShield,Cyber Security,Penetration Testing;Python;Firewall,Delhi,Onsite,6,17000,3,7
+INT027,IoTSmart,IoT,Arduino;IoT Protocols;C,Chennai,Onsite,5,12000,5,6.5
+INT028,AdSpark,Digital Marketing,Content Marketing;SEO;Email Marketing,Remote,Remote,3,8500,9,6
+INT029,Visionary Labs,Computer Vision,OpenCV;TensorFlow;Python,Pune,Hybrid,6,21000,2,8
+INT030,DevCore,Software Development,Java;Spring;REST API,Bangalore,Onsite,6,17000,6,6.8
+INT031,TechNova Solutions,Web Development,HTML;CSS;Bootstrap,Chennai,Hybrid,4,13000,7,6.5
+INT032,CodeCraft Pvt Ltd,Data Science,R;SQL;Data Mining,Bangalore,Remote,6,18000,4,7.2
+INT033,AI Labs India,Software Development,C++;Algorithms;Data Structures,Hyderabad,Onsite,6,19000,5,7
+INT034,FinEdge Analytics,Digital Marketing,SEM;Google Analytics,Mumbai,Hybrid,3,9500,8,6
+INT035,CloudSphere Tech,Cyber Security,Kali Linux;Threat Analysis,Remote,Remote,6,16000,3,7
+INT036,SecureNet Systems,IoT,MQTT;Zigbee;Python,Delhi,Onsite,5,15000,4,6.8
+INT037,GreenTech Innovations,Data Science,Python;SciPy;Jupyter,Chennai,Hybrid,6,17000,5,7
+INT038,MarketMinds Digital,Web Development,PHP;MySQL;Laravel,Remote,Remote,4,11000,7,6.5
+INT039,AutoAI Motors,Artificial Intelligence,LSTMs;Reinforcement Learning,Pune,Onsite,6,23000,3,8
+INT040,HealthTech Systems,Cloud Computing,GCP;Cloud Functions,Bangalore,Hybrid,6,20000,4,7.2
+INT041,DataBridge Corp,Cyber Security,Ethical Hacking;Shell Scripting,Chennai,Onsite,6,18000,3,7.5
+INT042,WebGenix,Digital Marketing,Facebook Ads;Content Creation,Hyderabad,Remote,3,9000,10,6
+INT043,NextGen AI,Computer Vision,Medical Imaging;DICOM,Delhi,Hybrid,6,22000,2,8
+INT044,Insight Analytics,Software Development,C#;ASP.NET;MSSQL,Mumbai,Onsite,6,17000,5,6.8
+INT045,CloudNet Systems,Data Science,Big Data;Hadoop;Spark,Bangalore,Hybrid,6,19500,4,7
+INT046,SecureByte,Web Development,Django;PostgreSQL;JQuery,Chennai,Onsite,4,14500,6,6.5
+INT047,IoTWorks,Artificial Intelligence,Machine Vision;MLOps,Hyderabad,Hybrid,6,21000,3,7.5
+INT048,BrandBoost,Cloud Computing,AWS Lambda;Serverless,Remote,Remote,6,18500,5,7
+INT049,VisionTech,Cyber Security,Blockchain Security;Cryptography,Pune,Onsite,6,17500,3,7.2
+INT050,SoftWave,Data Analytics,R;Statistical Modeling,Delhi,Hybrid,4,12000,6,6.5
+INT051,AlgoEdge,IoT,Embedded Linux;Device Drivers,Chennai,Onsite,5,13500,4,6.8
+INT052,CodeHive,Artificial Intelligence,Generative AI;LLMs,Bangalore,Hybrid,6,23000,2,8
+INT053,DeepMind Labs,Cloud Computing,Kubernetes;Helm;Prometheus,Hyderabad,Onsite,6,20500,4,7.2
+INT054,DataVista,Cyber Security,Forensics;Reverse Engineering,Mumbai,Onsite,6,16500,3,7
+INT055,CloudOps,Digital Marketing,Video Marketing;TikTok,Remote,Remote,3,8800,9,6
+INT056,CyberShield,Computer Vision,Augmented Reality;Unity,Delhi,Hybrid,6,20500,2,7.8
+INT057,IoTSmart,Software Development,Python;Flask;React Native,Chennai,Onsite,6,16500,7,6.5
+INT058,AdSpark,Data Analytics,Python;Matplotlib;Seaborn,Remote,Remote,4,11500,6,6
+INT059,Visionary Labs,Web Development,Angular;TypeScript;RxJS,Pune,Onsite,6,15500,5,6.8
+INT060,DevCore,Digital Marketing,Email Marketing;HubSpot,Bangalore,Hybrid,3,9200,8,6
+INT061,TechNova Solutions,Cloud Computing,OpenStack;Virtualization,Chennai,Onsite,6,19000,4,7
+INT062,CodeCraft Pvt Ltd,Cyber Security,Incident Response;Splunk,Bangalore,Onsite,6,18000,3,7.5
+INT063,AI Labs India,Data Analytics,SAS;Data Warehousing,Hyderabad,Hybrid,4,12500,5,6.5
+INT064,FinEdge Analytics,IoT,Smart Grids;LoRaWAN,Mumbai,Onsite,5,15500,4,6.8
+INT065,CloudSphere Tech,Artificial Intelligence,Edge AI;TinyML,Remote,Remote,6,21500,3,8
+INT066,SecureNet Systems,Data Science,Statistical Modeling;A/B Testing,Delhi,Hybrid,6,17500,5,7
+INT067,GreenTech Innovations,Web Development,Vue.js;Firebase;Jest,Chennai,Onsite,4,13500,6,6.5
+INT068,MarketMinds Digital,Software Development,Golang;Microservices,Remote,Remote,6,18000,4,7.2
+INT069,AutoAI Motors,Data Analytics,QlikView;Data Cleansing,Pune,Hybrid,3,10500,6,6
+INT070,HealthTech Systems,IoT,Healthcare IoT;HL7,Bangalore,Onsite,5,14500,4,6.5
+INT071,DataBridge Corp,Digital Marketing,Conversion Rate Optimization,Chennai,Hybrid,3,9800,9,6
+INT072,WebGenix,Computer Vision,3D Reconstruction;Photogrammetry,Hyderabad,Onsite,6,21500,2,8
+INT073,NextGen AI,Software Development,Ruby on Rails;API Design,Delhi,Onsite,6,17500,6,6.8
+INT074,Insight Analytics,Cloud Computing,DigitalOcean;CI/CD,Mumbai,Hybrid,6,19000,4,7
+INT075,CloudNet Systems,Cyber Security,SCADA Security;ICS,Bangalore,Onsite,6,16500,3,7.2
+INT076,SecureByte,Artificial Intelligence,Computer Vision;CNNs,Chennai,Hybrid,6,22500,2,7.8
+INT077,IoTWorks,Data Science,Time Series Analysis;Forecasting,Hyderabad,Onsite,6,16000,5,7
+INT078,BrandBoost,Data Analytics,Excel VBA;Financial Modeling,Remote,Remote,4,10800,7,6
+INT079,VisionTech,IoT,Robotics;ROS,Pune,Onsite,5,15000,4,6.8
+INT080,SoftWave,Digital Marketing,PPC;A/B Testing,Delhi,Remote,3,8200,10,6
+INT081,AlgoEdge,Computer Vision,Object Detection;YOLO,Chennai,Hybrid,6,22000,2,8
+INT082,CodeHive,Software Development,Kotlin;Android Development,Bangalore,Onsite,6,18500,5,7
+INT083,DeepMind Labs,Data Science,Quantum Computing;Qiskit,Hyderabad,Hybrid,6,25000,2,8.5
+INT084,DataVista,Web Development,WordPress;Elementor;SEO,Mumbai,Onsite,3,12500,8,6.5
+INT085,CloudOps,Artificial Intelligence,Ethical AI;Bias Detection,Remote,Remote,6,20000,3,7.5
+INT086,CyberShield,Data Science,Bioinformatics;Genomics,Delhi,Onsite,6,19000,4,7.2
+INT087,IoTSmart,Cloud Computing,Salesforce;Heroku,Chennai,Hybrid,6,18000,5,7
+INT088,AdSpark,Cyber Security,GDPR;Compliance;Audit,Remote,Remote,6,17000,3,7
+INT089,Visionary Labs,Digital Marketing,Influencer Marketing;PR,Pune,Onsite,3,9500,9,6
+INT090,DevCore,Computer Vision,Satellite Imagery;GIS,Bangalore,Hybrid,6,23000,2,8
+INT091,Quantum Leap Solutions,Artificial Intelligence,Quantum ML;Optimization,Delhi,Hybrid,6,25000,2,8.5
+INT092,DataStream Inc,Data Analytics,BigQuery;ETL;Data Governance,Hyderabad,Onsite,4,13500,5,6.5
+INT093,InfraSphere,Cloud Computing,VMWare;vSphere;Networking,Mumbai,Onsite,6,19500,4,7
+INT094,SecureCode Corp,Cyber Security,Red Teaming;Blue Teaming,Pune,Hybrid,6,18000,3,7.5
+INT095,BioSense Tech,IoT,Medical Sensors;Biometrics,Chennai,Onsite,5,14800,4,6.8
+INT096,MarketBoost Global,Digital Marketing,Growth Hacking;AARRR,Remote,Remote,3,9000,10,6
+INT097,SwiftDev Solutions,Software Development,Rust;WebAssembly;DevOps,Bangalore,Onsite,6,19000,6,7
+INT098,Visionary Insights,Computer Vision,Drones;LiDAR;SLAM,Delhi,Hybrid,6,24000,2,8.2
+INT099,Global Data Corp,Data Science,Scala;Kafka;Distributed Systems,Hyderabad,Remote,6,21000,5,7.5
+INT100,WebInnovate Labs,Web Development,Svelte;Tailwind CSS;GraphQL,Mumbai,Onsite,4,15000,7,6.8

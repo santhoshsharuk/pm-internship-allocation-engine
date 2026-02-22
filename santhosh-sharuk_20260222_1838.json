@@ -1,0 +1,691 @@
+{
+  "picture": {
+    "hidden": false,
+    "url": "https://santhoshsharuk.me/image/santhosh-sharuk.jpg",
+    "size": 64,
+    "rotation": 0,
+    "aspectRatio": 1,
+    "borderRadius": 0,
+    "borderColor": "rgba(0, 0, 0, 0)",
+    "borderWidth": 0,
+    "shadowColor": "rgba(0, 0, 0, 0.5)",
+    "shadowWidth": 0
+  },
+  "basics": {
+    "name": "Santhosh Sharuk",
+    "headline": "I'm not just a developer, I'm a builder.",
+    "email": "santhoshsharuk16@gmail.com",
+    "phone": "+918110960489",
+    "location": "Nagercoil",
+    "website": {
+      "url": "https://santhioshsharuk.me",
+      "label": "Know me .................................... ( https://santhoshsharuk.me )"
+    },
+    "customFields": []
+  },
+  "summary": {
+    "title": "Summary",
+    "columns": 1,
+    "hidden": false,
+    "content": "<p>AI Developer skilled in Python, machine learning, and automation. Experienced in developing AI-driven web applications and tools using Hugging Face, TensorFlow, and Firebase. Passionate about building intelligent solutions that enhance productivity and user experience.</p>"
+  },
+  "sections": {
+    "profiles": {
+      "title": "Profiles",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "pbgnid5icjby01wt9lls5rje",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "icon": "github",
+          "network": "Github",
+          "username": "santhoshsharuk",
+          "website": {
+            "url": "https://github.com/santhoshsharuk",
+            "label": "https://github.com/santhoshsharuk"
+          }
+        },
+        {
+          "id": "hue6sonj6k24brin6d71gika",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "icon": "huggingface",
+          "network": "Hugging Face",
+          "username": "Santhoshsharuk",
+          "website": {
+            "url": "https://huggingface.co/santhoshsharuk",
+            "label": "https://huggingface.co/santhoshsharuk"
+          }
+        },
+        {
+          "id": "grzjpj9uyi0e1mf62w0yx7v9",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "icon": "instagram",
+          "network": "Instagram",
+          "username": "Santhosh  sharuk",
+          "website": {
+            "url": "https://www.instagram.com/santhosh_sharuk/",
+            "label": "https://www.instagram.com/santhosh_sharuk/"
+          }
+        },
+        {
+          "id": "f52ioa6dh6g8kzdh2mrpjc3k",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "icon": "Youtube",
+          "network": "Youtube",
+          "username": "santhosh sharuk",
+          "website": {
+            "url": "https://www.youtube.com/@santhosh-sharuk",
+            "label": "https://www.youtube.com/@santhosh-sharuk"
+          }
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "xrssi0qy96nao6kqxrr7d43k",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "company": "Crazy coconut",
+          "position": "Intern",
+          "location": "Tirunelveli,TamilNadu",
+          "period": "February2023-February2024",
+          "website": {
+            "url": "https://www.crazycoconut.in/",
+            "label": ""
+          },
+          "description": "<p>• Supported promotional workflows linked with coupon and reward campaigns</p>"
+        },
+        {
+          "id": "019c2714-b9ae-74ef-a0f6-3347b36e62a8",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "company": "Hawk'n Technologies",
+          "position": "Python Full stack Developer Intern",
+          "location": "Theni",
+          "period": "Nov 2025 - Jan 2026",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>• Worked with HTML and backend systems for web applications</p><p>• Used Linux environments for development and testing</p><p>• Supported email workflows and basic automation</p><p>• Collaborated with team members to meet deadlines</p>"
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "h01ovibgwzx43zm3j7kyq13y",
+          "hidden": false,
+          "school": "St.Xavier's Catholic College of Enginnering ",
+          "degree": "B.Tech",
+          "area": "Artificial Intelligence and Data Science",
+          "grade": "6.81",
+          "location": "",
+          "period": "November2022-Present",
+          "website": {
+            "url": "https://www.sxcce.edu.in/web2/",
+            "label": ""
+          },
+          "description": "<p></p>"
+        },
+        {
+          "id": "oia2uw758cjeubtvyg61hvcf",
+          "hidden": false,
+          "school": "Carmel Higher Secondary School – Nagercoil, Tamil Nadu",
+          "degree": "Secondary and Higher Secondary Education",
+          "area": "Maths – Biology",
+          "grade": "9.2",
+          "location": "",
+          "period": "June 2015 – March 2021",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p></p>"
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "gmfs5jcmhnubtyj6whe9l8vg",
+          "hidden": false,
+          "name": "Podcost Ai ",
+          "period": "May2025-May2025",
+          "website": {
+            "url": "https://santhoshsharuk.me/-Podcast-AI-Model/",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "s8vfxza6mzdh8spr5l2k7omm",
+          "hidden": false,
+          "name": "Career By Ai",
+          "period": "September",
+          "website": {
+            "url": "https://santhoshsharuk.me/careeraiwebsite/",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "f0xcy5yu1a6v1iot1wgdrvhq",
+          "hidden": false,
+          "name": "Hearify",
+          "period": "Augest2025-Auguest2025",
+          "website": {
+            "url": "https://santhoshsharuk.me/Hearify/",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "zy3j761furu1o9yx1ierdk4q",
+          "hidden": true,
+          "name": "LobeHub",
+          "period": "September2025-September2025x`",
+          "website": {
+            "url": "https://santhoshsharuk.me/lobehub-icon-helper/",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "ca4ueg9idhsb6fcye0w1fanu",
+          "hidden": true,
+          "name": "Fin Tracker",
+          "period": "October2025-October2025",
+          "website": {
+            "url": "https://santhoshsharuk.me/fintracker/",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "zf741qy846f999c9bku18f2i",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "VoxCMD",
+          "period": "June2025-November",
+          "website": {
+            "url": "https://santhoshsharuk.me/voxcmd/",
+            "label": ""
+          },
+          "description": "<p>An AI-based terminal that converts natural language and voice commands into executable system commands.</p>"
+        },
+        {
+          "id": "jqcsbvd7up541ede3hlg23ad",
+          "hidden": false,
+          "name": "Job Application Tracker – Smart Career Log",
+          "period": "November2025-November2025",
+          "website": {
+            "url": "https://santhoshsharuk.me/Job_tracker/",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "j7ulboctdnb6rjobmwot81dz",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "Invoice-generator-Free",
+          "period": "Sep 2024-Sep 2025",
+          "website": {
+            "url": "https://santhoshsharuk.me/invoice-generator/",
+            "label": ""
+          },
+          "description": "<blockquote><p>Create professional invoices in seconds—free and hassle-free.</p></blockquote><p></p>"
+        },
+        {
+          "id": "vjveu7pw4mdk9r2yxtmm9fhj",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "AI-Powered CRM for Smart Business Growth",
+          "period": "",
+          "website": {
+            "url": "https://crm.santhoshsharuk.me/",
+            "label": ""
+          },
+          "description": "<blockquote><p>AI-powered CRM that automates lead management, smart follow-ups, and deal closures.</p></blockquote><p></p>"
+        },
+        {
+          "id": "xygl9v0wrnz6uu5p073pc57r",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "AI-Based Face Recognition Attendance System",
+          "period": "Dec 2025",
+          "website": {
+            "url": "https://tap-and-go-website.pages.dev/",
+            "label": ""
+          },
+          "description": "<blockquote><p><strong>AI-based face recognition system for fast, accurate, and contactless attendance.</strong> </p></blockquote><p></p>"
+        },
+        {
+          "id": "019c2721-f5fe-75e1-ae73-1c3ce5fb5787",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "Intelligent AI Meeting Assistant",
+          "period": "Jan 15 - Jan 20",
+          "website": {
+            "url": "https://voinoteapi.onrender.com/",
+            "label": ""
+          },
+          "description": "<p>Turns meetings into clarity using AI.</p>"
+        },
+        {
+          "id": "019c272c-ea52-735b-8fa0-6c094146c2b8",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "AI Content Management System for Digital Marketing",
+          "period": "Jan 2026",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "019c273f-73fe-759a-b4cf-a282666dea99",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "Voice-Enabled RAG CRM Assistant (Tamil & English)",
+          "period": "",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<blockquote><p>Voice-enabled RAG system for intelligent CRM data querying in Tamil and English.</p></blockquote><p></p>"
+        },
+        {
+          "id": "019c4080-8ce1-7642-b9ba-afab999d3a75",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "ERP Mobile System – Django",
+          "period": "1 Month",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>• Built a mobile-first ERP backend using Django</p><p>• Managed centralized business data and user workflows</p><p>• Designed APIs for real-time operations</p>"
+        }
+      ]
+    },
+    "skills": {
+      "title": "Skills",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "b9jbovr249jrnf75o70w3is2",
+          "hidden": false,
+          "icon": "",
+          "name": "Technical Skills",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Programming: Python",
+            "JavaScript",
+            "C# Frameworks: TensorFlow",
+            "PyTorch",
+            "React",
+            "Firebase Tools: Git",
+            "Hugging Face",
+            "Figma",
+            "TensorFlow / PyTorch",
+            "Natural Language Processing",
+            "Deep Learning",
+            "LangChain",
+            "AWS",
+            "LLM",
+            "SLM",
+            "RAG",
+            "HTML",
+            "CSS",
+            "Django"
+          ]
+        },
+        {
+          "id": "xq0pfevcnk47zcm2kx9i59kz",
+          "hidden": false,
+          "icon": "",
+          "name": "AI Development & Automation",
+          "proficiency": "Blending AI tools and coding to rapidly create smart, creative, and efficient digital solutions.",
+          "level": 0,
+          "keywords": [
+            "Google AI Studio",
+            "ChatGPT",
+            "Claude",
+            "Gemini",
+            "Firebase Studio",
+            "Google AI Studio Build",
+            "cursor",
+            "Gemini CLI",
+            "Copilot CLI"
+          ]
+        },
+        {
+          "id": "mb3me4x2c7799qfefoxnuqz0",
+          "hidden": false,
+          "icon": "",
+          "name": " Programming & Development",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Python",
+            "C#",
+            "React",
+            "Tkinter",
+            "Unity",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Firebase"
+          ]
+        },
+        {
+          "id": "o9pq5gie4srffc44rct5ef9f",
+          "hidden": false,
+          "icon": "",
+          "name": "Web & Mobile Development:",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Full-stack web apps",
+            "SaaS platforms",
+            "PWA development"
+          ]
+        },
+        {
+          "id": "mvp49n79rzirkktntmtvp2ev",
+          "hidden": false,
+          "icon": "",
+          "name": "Other Technical Skills",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Simple hardware projects",
+            "IoT solutions",
+            "workflow automation"
+          ]
+        },
+        {
+          "id": "amjiht9s7i33keg70yvimdlt",
+          "hidden": false,
+          "icon": "",
+          "name": "3D Design & AR/VR",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Blender",
+            "3D modeling",
+            "animation",
+            "VFX",
+            "AR/VR"
+          ]
+        },
+        {
+          "id": "f45gvpwfrudykqcjp1mg1jck",
+          "hidden": false,
+          "icon": "",
+          "name": "Soft Skill",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Team Management",
+            "Project Management",
+            "Freelancing",
+            "Fast Learner",
+            "Problem Solving",
+            "Communication",
+            "Adaptability",
+            "Collaboration",
+            "Creativity",
+            "Critical Thinking",
+            "Time Management",
+            "Leadership",
+            "Decision Making",
+            "Innovation",
+            "Strategic Planning",
+            "Attention to Detail",
+            "Conflict Resolution",
+            "Mentoring",
+            "Networking",
+            "Resourcefulness",
+            "Self-Motivation",
+            "Resilience",
+            "Initiative",
+            "Analytical Thinking",
+            "Multitasking"
+          ]
+        },
+        {
+          "id": "019c275a-d255-77ad-8547-03446425aa47",
+          "hidden": false,
+          "icon": "acorn",
+          "name": "IoT Skills",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Arduino",
+            "Sensor Interfacing",
+            "Basic Electronics",
+            "Simple Automation",
+            "IoT Fundamentals\\"
+          ]
+        },
+        {
+          "id": "019c2761-7d6a-704a-a812-e0fd6044c4fe",
+          "hidden": false,
+          "icon": "acorn",
+          "name": "Teaching & Mentoring (Z2Learn)",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Beginner-Friendly Teaching",
+            "Technical Training",
+            "Practical Learning",
+            "Student Mentoring"
+          ]
+        }
+      ]
+    },
+    "languages": {
+      "title": "Languages",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "iaiypwdhuke5pca6bi6h1obu",
+          "hidden": false,
+          "language": "Tamil",
+          "fluency": "",
+          "level": 0
+        },
+        {
+          "id": "z67oz8qlay491zhil9jt45dc",
+          "hidden": false,
+          "language": "English",
+          "fluency": "",
+          "level": 0
+        }
+      ]
+    },
+    "interests": {
+      "title": "Interests",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "awards": {
+      "title": "Awards",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "gkjsusuikwln71dksmycw1gt",
+          "hidden": false,
+          "title": "IAM ",
+          "awarder": "Pephands",
+          "date": "November 2023",
+          "website": {
+            "url": "https://pephands.org/recent-events/ideas-are-made",
+            "label": ""
+          },
+          "description": ""
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "publications": {
+      "title": "Publications",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "volunteer": {
+      "title": "Volunteering",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "references": {
+      "title": "References",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    }
+  },
+  "customSections": [
+    {
+      "title": "Custom Section",
+      "columns": 1,
+      "hidden": false,
+      "id": "a5kg6rwx7ozq4zhs26va6wya",
+      "type": "experience",
+      "items": []
+    }
+  ],
+  "metadata": {
+    "template": "gengar",
+    "layout": {
+      "sidebarWidth": 35,
+      "pages": [
+        {
+          "fullWidth": false,
+          "main": [
+            "summary",
+            "profiles",
+            "experience",
+            "education",
+            "projects",
+            "volunteer",
+            "references",
+            "a5kg6rwx7ozq4zhs26va6wya"
+          ],
+          "sidebar": [
+            "skills",
+            "interests",
+            "certifications",
+            "awards",
+            "publications",
+            "languages"
+          ]
+        }
+      ]
+    },
+    "css": {
+      "enabled": false,
+      "value": "* {\n\toutline: 1px solid #000;\n\toutline-offset: 4px;\n}"
+    },
+    "page": {
+      "gapX": 4,
+      "gapY": 6,
+      "marginX": 16,
+      "marginY": 16,
+      "format": "a4",
+      "locale": "en-US",
+      "hideIcons": false
+    },
+    "design": {
+      "level": {
+        "icon": "star",
+        "type": "circle"
+      },
+      "colors": {
+        "primary": "rgba(71, 85, 105, 1)",
+        "text": "rgba(0, 0, 0, 1)",
+        "background": "rgba(255, 255, 255, 1)"
+      }
+    },
+    "typography": {
+      "body": {
+        "fontFamily": "IBM Plex Serif",
+        "fontWeights": [
+          "400",
+          "400",
+          "600"
+        ],
+        "fontSize": 10.5,
+        "lineHeight": 1.5
+      },
+      "heading": {
+        "fontFamily": "IBM Plex Serif",
+        "fontWeights": [
+          "600"
+        ],
+        "fontSize": 13.5,
+        "lineHeight": 1.5
+      }
+    },
+    "notes": ""
+  }
+}

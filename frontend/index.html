@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Smart Internship Matching Engine</title>
+    <meta
+      name="description"
+      content="AI-powered system that intelligently matches candidate resumes with optimal internship opportunities using Gemini AI."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <!-- ── Animated Background ── -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- ── Header ── -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path
+                d="M16 2L2 9L16 16L30 9L16 2Z"
+                fill="url(#g1)"
+                opacity="0.9"
+              />
+              <path
+                d="M2 23L16 30L30 23"
+                stroke="url(#g2)"
+                stroke-width="2"
+                fill="none"
+              />
+              <path
+                d="M2 16L16 23L30 16"
+                stroke="url(#g2)"
+                stroke-width="2"
+                fill="none"
+              />
+              <defs>
+                <linearGradient id="g1" x1="2" y1="2" x2="30" y2="16">
+                  <stop stop-color="#8B5CF6" />
+                  <stop offset="1" stop-color="#06B6D4" />
+                </linearGradient>
+                <linearGradient id="g2" x1="2" y1="16" x2="30" y2="30">
+                  <stop stop-color="#8B5CF6" />
+                  <stop offset="1" stop-color="#06B6D4" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <span class="logo-text"
+            >InternMatch<span class="logo-ai">AI</span></span
+          >
+        </div>
+        <div class="header-badge">
+          <span class="badge-dot"></span>
+          <span id="statusText">System Ready</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ── Main Content ── -->
+    <main class="main">
+      <div class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="heroSection">
+          <div class="hero-tag">🚀 PM Internship Smart Allocation Engine</div>
+          <h1 class="hero-title">
+            AI-Powered <span class="gradient-text">Internship Matching</span>
+          </h1>
+          <p class="hero-desc">
+            Upload your resume and let our AI engine find the perfect internship
+            match. Powered by hybrid rule-based scoring and Gemini AI semantic
+            understanding.
+          </p>
+
+          <!-- Stats Row -->
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-num" id="statInternships">100</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Domains</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">&lt;5s</span>
+              <span class="stat-label">Matching</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="upload-section" id="uploadSection">
+          <div class="upload-card">
+            <div class="upload-header">
+              <h2>Upload Resume JSON</h2>
+              <p>Drag & drop your resume file, or paste JSON directly</p>
+            </div>
+
+            <div class="upload-zone" id="uploadZone">
+              <div class="upload-icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path
+                    d="M24 6V32M24 6L16 14M24 6L32 14"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M8 28V38C8 40.2 9.8 42 12 42H36C38.2 42 40 40.2 40 38V28"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <p class="upload-text">
+                Drop your <strong>.json</strong> resume file here
+              </p>
+              <p class="upload-subtext">or click to browse</p>
+              <input type="file" id="fileInput" accept=".json" hidden />
+            </div>
+
+            <div class="upload-divider">
+              <span>OR</span>
+            </div>
+
+            <div class="paste-area">
+              <textarea
+                id="jsonInput"
+                placeholder="Paste your resume JSON here..."
+                spellcheck="false"
+              ></textarea>
+            </div>
+
+            <div class="upload-actions">
+              <button class="btn btn-primary" id="matchBtn" disabled>
+                <svg
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  width="18"
+                  height="18"
+                >
+                  <path
+                    d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z"
+                  />
+                </svg>
+                Find My Internships
+              </button>
+              <button class="btn btn-ghost" id="sampleBtn">
+                Load Sample Resume
+              </button>
+            </div>
+
+            <div class="file-info" id="fileInfo" style="display: none">
+              <svg
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="16"
+                height="16"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                />
+              </svg>
+              <span id="fileName"></span>
+              <button class="btn-clear" id="clearBtn">✕</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Loading State -->
+        <section
+          class="loading-section"
+          id="loadingSection"
+          style="display: none"
+        >
+          <div class="loading-card">
+            <div class="loading-spinner">
+              <div class="spinner-ring"></div>
+              <div class="spinner-ring"></div>
+              <div class="spinner-ring"></div>
+            </div>
+            <h3 id="loadingTitle">Analyzing Your Profile...</h3>
+            <div class="loading-steps">
+              <div class="step active" id="step1">
+                <div class="step-dot"></div>
+                <span>Parsing resume data</span>
+              </div>
+              <div class="step" id="step2">
+                <div class="step-dot"></div>
+                <span>Scoring 100 internships</span>
+              </div>
+              <div class="step" id="step3">
+                <div class="step-dot"></div>
+                <span>AI ranking best matches</span>
+              </div>
+              <div class="step" id="step4">
+                <div class="step-dot"></div>
+                <span>Generating recommendations</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Results Section -->
+        <section
+          class="results-section"
+          id="resultsSection"
+          style="display: none"
+        >
+          <!-- Candidate Summary -->
+          <div class="candidate-card" id="candidateCard">
+            <div class="candidate-header">
+              <div class="candidate-avatar" id="candidateAvatar">?</div>
+              <div class="candidate-info">
+                <h2 id="candidateName">Candidate</h2>
+                <p class="candidate-meta">
+                  <span id="candidateLocation">📍 Location</span>
+                  <span class="meta-sep">•</span>
+                  <span id="candidateCGPA">📊 CGPA</span>
+                  <span class="meta-sep">•</span>
+                  <span id="candidateDomain">🎯 Domain</span>
+                </p>
+              </div>
+              <div class="candidate-badge" id="geminiTag" style="display: none">
+                <span>✨ Gemini Enhanced</span>
+              </div>
+            </div>
+            <div class="candidate-skills" id="candidateSkills"></div>
+            <p class="results-summary" id="resultsSummary"></p>
+          </div>
+
+          <!-- Match Cards -->
+          <div class="matches-grid" id="matchesGrid"></div>
+
+          <!-- Try Again -->
+          <div class="try-again">
+            <button class="btn btn-ghost" id="resetBtn">
+              ← Upload Another Resume
+            </button>
+          </div>
+        </section>
+
+        <!-- Error State -->
+        <section class="error-section" id="errorSection" style="display: none">
+          <div class="error-card">
+            <div class="error-icon">⚠️</div>
+            <h3 id="errorTitle">Something went wrong</h3>
+            <p id="errorMessage">Please check your JSON and try again.</p>
+            <button class="btn btn-primary" id="retryBtn">Try Again</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>AI Smart Internship Matching Engine — PM Internship Scheme</p>
+        <p class="footer-sub">
+          Hybrid Rule-Based + Gemini AI Matching • Fair • Transparent • Scalable
+        </p>
+      </div>
+    </footer>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
